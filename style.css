@@ -1,0 +1,284 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf0;
+    color: #292929;
+}
+
+header {
+    background: #8b1e16;
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcf55;
+}
+
+.hero {
+    min-height: 380px;
+    background:
+        linear-gradient(#0008, #0008),
+        url("https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=1600&q=85")
+        center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e49b17;
+    color: #241507;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    margin: 6px 3px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #ffc34d;
+    transform: scale(1.03);
+}
+
+.bienvenida,
+.catalogo,
+.carrito,
+.compra,
+.privacidad,
+.contacto {
+    padding: 55px 7%;
+    text-align: center;
+}
+
+.bienvenida h2,
+.catalogo h2,
+.carrito h2,
+.compra h2,
+.privacidad h2,
+.contacto h2 {
+    color: #8b1e16;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.bienvenida p {
+    line-height: 1.7;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.producto {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #0002;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+}
+
+.producto img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.producto h3 {
+    margin: 14px 0 8px;
+}
+
+.producto p {
+    color: #8b1e16;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.carrito {
+    background: #fff0d5;
+}
+
+#contenidoCarrito {
+    max-width: 750px;
+    margin: 20px auto;
+}
+
+.item-carrito {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.item-carrito button {
+    background: #8b1e16;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#total {
+    color: #8b1e16;
+    margin: 20px;
+    font-size: 25px;
+}
+
+.compra form {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0002;
+    text-align: left;
+}
+
+.compra label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.compra input,
+.compra textarea,
+.compra select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.compra textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+.compra form .btn {
+    width: 100%;
+    margin: 22px 0 0;
+}
+
+#resultadoPedido {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background: #e1f5e5;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.privacidad {
+    background: #f5e6d2;
+}
+
+.privacidad p {
+    max-width: 750px;
+    margin: 12px auto;
+    line-height: 1.7;
+}
+
+.contacto {
+    background: white;
+    line-height: 2;
+}
+
+footer {
+    background: #8b1e16;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .bienvenida,
+    .catalogo,
+    .carrito,
+    .compra,
+    .privacidad,
+    .contacto {
+        padding: 38px 5%;
+    }
+
+    .item-carrito {
+        flex-direction: column;
+    }
+}
